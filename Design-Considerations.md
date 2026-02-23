@@ -1,1 +1,1 @@
-# Design considerations when making my Portfolio.
+# Design considerations and planning when making my Portfolio.
