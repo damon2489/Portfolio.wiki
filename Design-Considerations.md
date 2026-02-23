@@ -1,11 +1,12 @@
-# Design considerations and planning when making my Portfolio.
+# Design considerations and planning when making my portfolio.
 
 
 ## Overview
-
+I'm creating a website which displays all my projects in one place, as it is messy otherwise.
 
 
 ## End Users
+Employers who are looking for coding experience, and possibly clients who look at past work and quality.
 
 
 
@@ -13,8 +14,8 @@
 
 - Navigation Bar
     - Link to Homepage
-    - Spec2
-    - Spec3
+    - About me (profile)
+    - Projects
 - Req2
     - Spec1
     - Spec2
