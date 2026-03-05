@@ -2,7 +2,7 @@
 
 
 ## Overview
-I'm creating a website which displays all my 
+I'm creating a website which displays all my creations related to digital technology
 
 
 ## End Users
